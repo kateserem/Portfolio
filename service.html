@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service</title>
+    <link id="site_theme" rel="stylesheet" href="styles1.css"> <!--link to the current stylesheet (will be changed to the other when toggled)-->
+    <script src="script.js" defer></script> <!--javascript logic to control the style toggle button--></head>
+
+<body class="service_page">
+
+    <!--NAVIGATION BAR (The same for every page)-->
+    <div class="navbar_section">
+        <nav class="navbar_container">
+
+            <!-- Name on the nav bar (left side)-->
+            <div class="nav_name">Kate Serem</div> 
+
+            <!-- Navigation links to other pages-->
+            <ul class="navbar">
+                <li><a  href="index.html">Home</a></li> <!-- apply the class "active_nav" to indicate current page-->
+                <li><a href="qualifications.html">Qualifications</a></li>
+                <li><a href="service.html" class="active_nav">Service</a></li>
+                <li><a href="genai.html">AI</a></li>
+                <li><a class="portfolio_btn" href="portfolio.html">Portfolio</a></li> <!-- always green-->
+            </ul>
+
+            <!--toggle button for switching between style 1 and 2-->
+            <label class="switch">
+                <input type="checkbox" id="styleToggle"> <!--checkbox input-->
+                <span class="slider round"></span> <!--make it look like a sliding toggle switch-->
+            </label>
+
+        </nav>
+        
+    </div>
+
+    <!-- CURRENT CLUBS SECTION: (2) service cards to TAMU Cyberecurity and WiCyS club -->
+    <section class="service_section ">
+
+        <!-- DIVIDER LINE -->
+        <hr class="section_divider">
+        <!-- DIVIDER LINE -->
+
+        <h1 class="service_title">Current</h1> <!-- add a gradient style behind title block-->
+
+        <!-- Club (Service) Cards-->
+        <div class="service_list">
+
+            <!-- 1. TAMU CyberSecurity Club -->
+            <div class="service_card">
+
+                <!-- Content -->
+                <div class="service_left">
+                    <div class="service_name">TAMU CyberSec Club</div>
+                    <div class="service_tag">Member • Workshops • CTFs</div>
+                </div>
+
+                <!-- Description -->
+                <div class="service_desc">
+                    I am an active member of the Texas A&M Cybersecurity Club, participating in meetings,
+                    beginner workshops, and hands-on activities focused on defensive cybersecurity.
+                    
+                    <br><br> <!--line break-->
+
+                    <a class="card_button" href="https://cybr.club/" target="_blank" rel="noopener">Club Website</a>
+                    <a class="card_button" href="https://www.linkedin.com/company/cybrclub/" target="_blank">Club LinkedIn</a>
+
+                </div>
+            </div>
+
+            <!-- 2. TAMU WiCyS Club -->
+            <div class="service_card">
+
+                <!-- Content -->
+                <div class="service_left">
+                    <div class="service_name">TAMU WiCyS</div>
+                    <div class="service_tag">Member • Events • Professional Development</div>
+                </div>
+
+                <!-- Description -->
+                <div class="service_desc">
+                    I am involved in Women in Cybersecurity (WiCyS) at Texas A&amp;M, attending events and initiatives
+                    that support inclusion and career growth in cybersecurity.
+
+                    <br><br> <!--line break-->
+
+                    <a class="card_button" href="https://www.linkedin.com/company/tamu-wicys/" target="_blank">WiCyS LinkedIn</a>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- DIVIDER LINE -->
+        <hr class="section_divider">
+        <!-- DIVIDER LINE -->
+
+
+
+    </section>
+
+    <!-- FORMER CLUBS SECTION: (1) service card for Aggie Coding Club -->
+    <section class="service_section ">
+
+        <h1 class="service_title">Former</h1> <!-- add a gradient style behind title block-->
+
+        <!-- Club (Service) Cards-->
+        <div class="service_list">
+
+            <!-- 1. Aggie Coding Club -->
+            <div class="service_card">
+
+                <!-- Content -->
+                <div class="service_left">
+                    <div class="service_name">Aggie Coding Club</div>
+                    <div class="service_tag">Team Project • Collaboration</div>
+                </div>
+
+                <!-- Description -->
+                <div class="service_desc">
+                    I was previously a member of Aggie Coding Club, where I collaborated on programming projects
+                    and practiced teamwork through building features for a shared codebase.
+
+                    <br><br> <!--line break-->
+
+                    <a class="card_button" href="https://www.aggiecodingclub.com/" target="_blank" rel="noopener">Club Website</a>
+                    <a class="card_button" href="https://www.linkedin.com/company/aggie-codingclub/" target="_blank" rel="noopener">Club LinkedIn</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- DIVIDER LINE -->
+        <hr class="section_divider">
+        <!-- DIVIDER LINE -->
+
+    </section>
+    
+    <section class="service_text_section">
+
+        <div class="service_text_block">
+
+            <h1 class="hero_title">Service</h1>
+
+            <p class="hero_text">
+                I have gained connections with others student who share the same passions and interests 
+                as me. They provide a community that promotes growth and curiosity. Staying involved 
+                helps me build communication skills and learning from others who have been in the industry.
+
+            </p>
+
+            <p class="hero_text">
+                I participate in the Texas A&M Cybersecurity Club by attending weekly meetings, labs 
+                and beginner-friendly activities. I enjoy the different activity groups that they have 
+                to offer, as they range from non-technical to technical. They provide resources to gain 
+                cybersecurity-related certifications as well.
+            </p>
+
+            <p class="hero_text">
+                I am also involved in Women in Cybersecurity (WiCyS). Being part of WiCyS motivates 
+                me to stay proactive about building a career path, learning from others and preparing 
+                for opportunities like internships. They provide a space for women to be empowered and 
+                create a knit-tight community.
+
+            </p>
+
+            <p class="hero_text">
+                In the Aggie Coding Club, I practiced collaboration and teamwork through shared programming 
+                projects. The Aggie coding club is the first club I joined. These service experiences 
+                reflect my goal of learning consistently while also contributing to communities that make 
+                technical education more accessible.
+            </p>
+
+        </div>
+
+    
+    </section>
+
+</body>
+
+</html>

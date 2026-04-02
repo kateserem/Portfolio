@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio</title>
+    <link id="site_theme" rel="stylesheet" href="styles1.css"> <!--link to the current stylesheet (will be changed to the other when toggled)-->
+    <script src="script.js" defer></script> <!--javascript logic to control the style toggle button--></head>
+
+<body class="portfolio_page">
+
+    <!--NAVIGATION BAR (The same for every page)-->
+    <div class="navbar_section">
+        <nav class="navbar_container">
+
+            <!-- Name on the nav bar (left side)-->
+            <div class="nav_name">Kate Serem</div> 
+
+            <!-- Navigation links to other pages-->
+            <ul class="navbar">
+                <li><a  href="index.html">Home</a></li> <!-- apply the class "active_nav" to indicate current page-->
+                <li><a href="qualifications.html">Qualifications</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="genai.html">AI</a></li>
+                <li><a class="portfolio_btn active_nav" href="portfolio.html">Portfolio</a></li> <!-- always green-->
+            </ul>
+
+            <!--toggle button for switching between style 1 and 2-->
+            <label class="switch">
+                <input type="checkbox" id="styleToggle"> <!--checkbox input-->
+                <span class="slider round"></span> <!--make it look like a sliding toggle switch-->
+            </label>
+
+        </nav>
+
+        
+    </div>
+
+    <!-- PORTFOLIO HERO SECTION: including profile picture and small description -->
+    <div class="hero_section hero_portfolio ">
+        <div class="hero_wrap"> <!-- needing to center the following (1) white background card for profile pic and description-->
+
+            <!-- 1. white background card for profile pic and description -->
+            <div class="hero_card">
+                <img src="ProfessionalPhoto.jpg" class="profile_pic"> <!-- profile picture -->
+                <p class="hero_card_text">
+                    Here are some technical projects that reflect my interests in cybersecurity, systems, and
+                    building practical tools. Each project helped me grow in debugging, problem solving, and writing
+                    clear code.
+                </p>
+
+                <div class="portfolio_text_block">
+                    <h1 class="hero_title">Technical Portfolio</h1>
+
+                    <p class="hero_text">
+                        I am interested in blue teaming in cybersecurity. 
+                        I enjoy investigating how normal behavior looks in a system and 
+                        then designing ways to spot what does not match that baseline. I am 
+                        eager to learn more tools that are used in the industry.
+                    </p>
+
+                    <p class="hero_text">
+                        The File Integrity Monitoring (FIM) tool was mainly developed in Python. 
+                        It detects unauthorized file additions, deletions and modifications by 
+                        comparing current file hashes against a stored and confirmed baseline. 
+                        I implemented SHA-256 hashing and structured logs so the results can be 
+                        used for audits, incident tracking and forensic review.
+
+                    </p>
+
+                    <p class="hero_text">
+                        The Keylogger Detection tool does process analysis with the psutil library. 
+                        This project strengthened my ability to reason through suspicious behavior, 
+                        such as unusual parent-child process chains and abnormal execution paths. 
+                        I also implemented clean command-line options and produced structured JSON/NDJSON output. 
+                        Therefore, these logs could be used with SIEM.
+                    </p>
+
+                    <p class="hero_text">
+                        I also work on systems-oriented projects in C++ while being in the Aggie Coding Club. 
+                        One feature I implemented in the Engine12 project was a terminal interface that stores 
+                        messages with a scrollable view. This experience taught me how to build features and 
+                        integrate them into existing code.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    
+
+    <!-- PROJECT CARDS SECTION: with (3) project cards + previous (old) portfolio site-->
+    <div class="section_cards ">
+
+        <!-- DIVIDER LINE -->
+        <hr class="section_divider">
+        <!-- DIVIDER LINE -->
+        <h1 class="section_title">Projects</h1>
+
+        <!-- 1. File Integrity Monitoring (FIM) -->
+        <div class="card">
+            <h3>File Integrity Monitoring (FIM) | Python (SHA-256 / haslib) </h3>
+            <p>Built a command-line interface file-integrity monitor that detects unauthorized adds/deletes/modifications via SHA-256 verification and baseline comparison </p>
+            <p>Added real-time monitoring with interval scans and ignore-pattern filtering to reduce noise from logs/temp files during audits  </p>
+            <p>Generated JSON/NDJSON logs with UTC timestamps for SIEM ingestion, forensic analysis, and incident tracking </p>
+
+                <!-- Link to GitHub repository -->
+              <a href="https://github.com/kateserem/file-integrity-monitoring.git" class="card_button" target="_blank">View Repo</a>
+        </div>
+
+        <!-- 2. Keylogger Detection Tool -->
+        <div class="card">
+            <h3>Keylogger Detection Tool | Python (psutil) </h3>
+            <p>Open-Files heuristic + 4-hop lineage tracing to expose suspicious launches; command-line normalization and executable path bucketing</p>
+            <p>Rule-based severity scoring (clean→high) with allowlist, CLI flags (--lineage, --show-severity, --open-files, --pid, --interval, --verbose); timestamped JSON/NDJSON logging for SIEM/EDR ingestion</p>
+            <p>Verbose mode prints lineage tree, rule hits, and suspicious files for triage; supports single-PID targeting and interval scans </p>
+
+            <!-- Link to GitHub repository -->
+            <a href="https://github.com/kateserem/keylogger-detection-tool.git" class="card_button" target="_blank">View Repo</a>
+
+        </div>
+        
+        <!-- 3. Engine12 Game Engine Console UI -->
+        <div class="card">
+            <h3>Engine12 | Game Engine | C++ </h3>
+            <p> Implemented a console/terminal UI  in C++ (STL) + Dear ImGui; maintains a list of messages and renders a scrollable view with a basic input line. Integrated with the engine’s update/render loop  </p>
+
+            <!-- Link to GitHub repository -->
+            <a href="https://github.com/aggie-coding-club/Engine-12.git" class="card_button" target="_blank">View Repo</a>
+        </div>
+
+        <!-- 4. Previous Portfolio Website -->
+        <div class="card">
+            <h3>Previous Portfolio Website</h3>
+            <p>A portfolio site I built for a previous class showcasing earlier web development work.</p>
+
+            <a class="card_button" href="https://2fjkv3.csb.app/" target="_blank" rel="noopener">Visit Site</a>
+        </div>
+
+
+    </div>
+
+
+
+
+
+    <!-- FOOTER SECTION: with links to GitHub and LinkedIn -->
+    <div class="site_footer ">
+        <div class="footer_links">
+
+            <!-- GitHub link -->
+            <a href="https://github.com/kateserem" target="_blank"> <!-- open in new tab-->
+                <img src="github_icon.png">
+            </a>
+            
+            <!-- LinkedIn link -->
+            <a href="https://www.linkedin.com/in/kateserem" target="_blank"> <!-- open in new tab-->
+                <img src="linkedin_icon.png">
+            </a>
+        </div>
+    </div>
+
+</body>
+
+</html>

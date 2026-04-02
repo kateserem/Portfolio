@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI | Student Portfolio</title>
+</head>
+
+<body style="
+  margin:0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background:
+    linear-gradient(#ffffff 23px, #f2f2f2 24px),
+    linear-gradient(90deg, rgba(0,0,0,0.06) 1px, transparent 1px);
+  background-size: 100% 24px, 64px 100%;
+  color:#111;
+">
+
+  <!-- Top Nav -->
+  <div style="
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(6px);
+    border-bottom: 2px solid #111;
+  ">
+    <div style="
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 14px 16px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 12px;
+    ">
+      <div style="
+        font-weight: 900;
+        letter-spacing: 0.6px;
+        border: 2px solid #111;
+        padding: 6px 10px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #ffffff, #f7f7ff);
+      ">
+        Kate Serem
+      </div>
+
+      <nav style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+        <a href="index.html" style="
+          text-decoration:none;
+          color:#111;
+          border: 2px solid #111;
+          padding: 7px 10px;
+          border-radius: 12px;
+          background:#fff;
+          font-weight:700;
+        ">Home</a>
+
+        <a href="qualifications.html" style="
+          text-decoration:none;
+          color:#111;
+          border: 2px solid #111;
+          padding: 7px 10px;
+          border-radius: 12px;
+          background:#fff;
+          font-weight:700;
+        ">Qualifications</a>
+
+        <a href="service.html" style="
+          text-decoration:none;
+          color:#111;
+          border: 2px solid #111;
+          padding: 7px 10px;
+          border-radius: 12px;
+          background:#fff;
+          font-weight:700;
+        ">Service</a>
+
+        <a href="genai.html" aria-current="page" style="
+          text-decoration:none;
+          color:#111;
+          border: 2px solid #111;
+          padding: 7px 10px;
+          border-radius: 12px;
+          background: linear-gradient(135deg, #c7f9cc, #bde0fe);
+          font-weight:900;
+        ">AI</a>
+
+        <a href="portfolio.html" style="
+          text-decoration:none;
+          color:#111;
+          border: 2px solid #111;
+          padding: 7px 10px;
+          border-radius: 12px;
+          background:#fff;
+          font-weight:700;
+        ">Portfolio</a>
+      </nav>
+    </div>
+  </div>
+
+  <main style="max-width: 1050px; margin: 0 auto; padding: 28px 16px 70px;">
+
+    <!-- Title -->
+    <div style="display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+      <h1 style="
+        margin: 0;
+        font-size: 40px;
+        letter-spacing: 0.5px;
+        line-height: 1.05;
+      ">My Hobbies</h1>
+
+      <div style="
+        border: 2px solid #111;
+        padding: 10px 12px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #fff, #fff7e6);
+        font-size: 14px;
+        max-width: 520px;
+      ">
+        Click any tile to read more.
+      </div>
+    </div>
+
+    <!-- Centered “about me” bar -->
+    <section style="margin-top: 18px; display:flex; justify-content:center;">
+      <div style="
+        width: min(920px, 100%);
+        border: 2px solid #111;
+        border-radius: 14px;
+        padding: 14px 16px;
+        background: linear-gradient(135deg, #ffffff, #f6f9ff);
+        box-shadow: 6px 6px 0 #111;
+      ">
+        <div style="font-weight:900; margin-bottom:6px;">About me</div>
+        <div style="line-height:1.6;">
+          These are a few things I genuinely enjoy outside of school — they keep me motivated, creative, and consistent.
+        </div>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div style="margin-top: 18px; border-top: 2px dashed #111;"></div>
+
+    <!-- 2x2 Grid -->
+    <section style="margin-top: 18px;">
+      <div style="
+        display:grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      ">
+
+        <!-- health -->
+        <button
+          type="button"
+          class="tile"
+          data-title="health"
+          data-description="I love focusing on my health by staying active and reaching a minimum of 10k steps for daily movement, paired with a longer workout on the weekend to improve my VO2 max. I lost 30 pounds by focusing on meal preps with more nutritious food while still including my favorite foods from time to time. My next goal is to get stronger (and possibly leaner). It’s fun — it’s kind of like a game — and I genuinely enjoy taking care of myself."
+          style="
+            all: unset;
+            cursor: pointer;
+            border: 2px solid #111;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #ffffff, #eafff1);
+            box-shadow: 6px 6px 0 #111;
+            overflow:hidden;
+            display:flex;
+            flex-direction:column;
+            min-height: 320px;
+          "
+          aria-label="Open health tile"
+        >
+          <div style="position:relative; height: 210px;">
+            <img src="health1_img.jpg" alt="Health hobby image" style="
+              width:100%;
+              height:100%;
+              object-fit:cover;
+              display:block;
+              filter: saturate(1.05);
+            "/>
+
+            <div style="
+              position:absolute;
+              left: 12px;
+              top: 12px;
+              border: 2px solid #111;
+              background:#fff;
+              border-radius: 999px;
+              padding: 7px 12px;
+              font-weight: 900;
+              font-size: 14px;
+              text-transform:none;
+            ">health</div>
+          </div>
+
+          <div style="padding: 14px 14px 16px;">
+            <div style="line-height:1.55; font-size: 14px;">
+              Staying active, meal prepping, and building strength.
+            </div>
+
+            <div style="margin-top:10px; font-size:12px; border-top: 2px dashed #111; padding-top: 10px;">
+              Click to read more
+            </div>
+          </div>
+        </button>
+
+        <!-- thrifting -->
+        <button
+          type="button"
+          class="tile"
+          data-title="thrifting"
+          data-description="I gained a love for thrifting after losing a significant amount of weight. I like finding unique styles at a low price as I build my wardrobe. Finding that one piece and thinking, “If I didn’t come today, it wouldn’t be here — I’m so lucky,” gives me the same feeling as winning a gamble."
+          style="
+            all: unset;
+            cursor: pointer;
+            border: 2px solid #111;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #ffffff, #fff1fb);
+            box-shadow: 6px 6px 0 #111;
+            overflow:hidden;
+            display:flex;
+            flex-direction:column;
+            min-height: 320px;
+          "
+          aria-label="Open thrifting tile"
+        >
+          <div style="position:relative; height: 210px;">
+            <img src="thrifting_img.jpg" alt="Thrifting hobby image" style="
+              width:100%;
+              height:100%;
+              object-fit:cover;
+              display:block;
+              filter: saturate(1.05);
+            "/>
+
+            <div style="
+              position:absolute;
+              left: 12px;
+              top: 12px;
+              border: 2px solid #111;
+              background:#fff;
+              border-radius: 999px;
+              padding: 7px 12px;
+              font-weight: 900;
+              font-size: 14px;
+              text-transform:none;
+            ">thrifting</div>
+          </div>
+
+          <div style="padding: 14px 14px 16px;">
+            <div style="line-height:1.55; font-size: 14px;">
+              Finding unique pieces on a budget.
+            </div>
+
+            <div style="margin-top:10px; font-size:12px; border-top: 2px dashed #111; padding-top: 10px;">
+              Click to read more
+            </div>
+          </div>
+        </button>
+
+        <!-- skating -->
+        <button
+          type="button"
+          class="tile"
+          data-title="skating"
+          data-description="I love all forms of skating — ice skating, roller skating, skateboarding, and penny boarding — and I can’t wait to explore even more in the future, like skiing. I’ve loved skating since I was a kid and that love hasn’t changed."
+          style="
+            all: unset;
+            cursor: pointer;
+            border: 2px solid #111;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #ffffff, #f2f0ff);
+            box-shadow: 6px 6px 0 #111;
+            overflow:hidden;
+            display:flex;
+            flex-direction:column;
+            min-height: 320px;
+          "
+          aria-label="Open skating tile"
+        >
+          <div style="position:relative; height: 210px;">
+            <img src="skating_img.jpg" alt="Skating hobby image" style="
+              width:100%;
+              height:100%;
+              object-fit:cover;
+              display:block;
+              filter: saturate(1.05);
+            "/>
+
+            <div style="
+              position:absolute;
+              left: 12px;
+              top: 12px;
+              border: 2px solid #111;
+              background:#fff;
+              border-radius: 999px;
+              padding: 7px 12px;
+              font-weight: 900;
+              font-size: 14px;
+              text-transform:none;
+            ">skating</div>
+          </div>
+
+          <div style="padding: 14px 14px 16px;">
+            <div style="line-height:1.55; font-size: 14px;">
+              Ice, roller, board — all of it.
+            </div>
+
+            <div style="margin-top:10px; font-size:12px; border-top: 2px dashed #111; padding-top: 10px;">
+              Click to read more
+            </div>
+          </div>
+        </button>
+
+        <!-- gaming -->
+        <button
+          type="button"
+          class="tile"
+          data-title="gaming"
+          data-description="I still remember my first DS that my parents got me and playing New Super Mario Bros. 2. Since then I’ve explored games across a 3DS, Wii, PS5, and now a PC. Gaming has been a constant for me and I love seeing how different platforms and games evolve."
+          style="
+            all: unset;
+            cursor: pointer;
+            border: 2px solid #111;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #ffffff, #eaf6ff);
+            box-shadow: 6px 6px 0 #111;
+            overflow:hidden;
+            display:flex;
+            flex-direction:column;
+            min-height: 320px;
+          "
+          aria-label="Open gaming tile"
+        >
+          <div style="position:relative; height: 210px;">
+            <img src="gaming_img.jpg" alt="Gaming hobby image" style="
+              width:100%;
+              height:100%;
+              object-fit:cover;
+              display:block;
+              filter: saturate(1.05);
+            "/>
+
+            <div style="
+              position:absolute;
+              left: 12px;
+              top: 12px;
+              border: 2px solid #111;
+              background:#fff;
+              border-radius: 999px;
+              padding: 7px 12px;
+              font-weight: 900;
+              font-size: 14px;
+              text-transform:none;
+            ">gaming</div>
+          </div>
+
+          <div style="padding: 14px 14px 16px;">
+            <div style="line-height:1.55; font-size: 14px;">
+              From DS → PC, gaming has always been part of my life.
+            </div>
+
+            <div style="margin-top:10px; font-size:12px; border-top: 2px dashed #111; padding-top: 10px;">
+              Click to read more
+            </div>
+          </div>
+        </button>
+
+      </div>
+    </section>
+
+    <!-- REQUIRED: prompt used -->
+    <section style="margin-top: 22px;">
+      <div style="
+        border: 2px solid #111;
+        border-radius: 16px;
+        background: linear-gradient(135deg, #fff, #fff7e6);
+        box-shadow: 6px 6px 0 #111;
+        padding: 14px 14px 16px;
+      ">
+        <div style="font-weight:900; font-size:16px; margin-bottom:8px;">
+          This is the prompt I used to make this page
+        </div>
+
+        <pre id="usedPromptText" style="
+          margin: 0;
+          white-space: pre-wrap;
+          word-wrap: break-word;
+          font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+          font-size: 13px;
+          line-height: 1.65;
+          border-top: 2px dashed #111;
+          padding-top: 12px;
+        ">Create a genai.html page for my student portfolio website using inline CSS only (no external stylesheet).
+
+Layout:
+- Top navigation with links to Home, Qualifications, Service, AI (active), and Portfolio.
+- A centered “about me” bar under the page title.
+- A 2x2 grid with labeled tiles and images:
+  - health (use health1_img.jpg)
+  - thrifting (use thrifting_img.jpg)
+  - skating (use skating_img.jpg)
+  - gaming (use gaming_img.jpg)
+- Labels should be rounded (pill-shaped) and not all caps.
+- Page theme should be different from my main site (simple black/white notebook look).
+
+Interaction:
+- Add simple JavaScript so clicking a tile opens a modal with a short description.
+- Include a section at the bottom that says: “This is the prompt I used to make this page.”</pre>
+
+        <div style="margin-top: 12px; display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+          <button id="copyUsedPromptBtn" type="button" style="
+            cursor:pointer;
+            border: 2px solid #111;
+            background:#111;
+            color:#fff;
+            border-radius: 12px;
+            padding: 8px 12px;
+            font-weight: 900;
+          ">Copy prompt</button>
+
+          <div id="copyUsedStatus" style="font-size:13px; font-weight:800;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <div style="
+      margin-top: 18px;
+      border-top: 2px solid #111;
+      padding-top: 12px;
+      font-size: 13px;
+      line-height:1.6;
+    ">
+      <div style="font-weight:900;">Just my hobbies</div>
+      <div>This page is a snapshot of what I enjoy outside of school.</div>
+    </div>
+
+  </main>
+
+  <!-- Modal -->
+  <div id="modalBackdrop" role="dialog" aria-modal="true" aria-hidden="true"
+    style="
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 50;
+    "
+  >
+    <div style="
+      width: min(760px, 100%);
+      background:#fff;
+      border: 2px solid #111;
+      border-radius: 16px;
+      box-shadow: 10px 10px 0 #111;
+      overflow:hidden;
+    ">
+      <div style="
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        gap: 10px;
+        padding: 14px;
+        border-bottom: 2px dashed #111;
+        background: linear-gradient(135deg, #ffffff, #f6f9ff);
+      ">
+        <div id="modalTitle" style="
+          font-weight: 900;
+          font-size: 18px;
+          display:inline-block;
+          border: 2px solid #111;
+          border-radius: 999px;
+          padding: 6px 12px;
+          background:#fff;
+        ">title</div>
+
+        <button id="closeModalBtn" type="button" aria-label="Close modal"
+          style="
+            cursor:pointer;
+            border: 2px solid #111;
+            background:#fff;
+            border-radius: 12px;
+            padding: 8px 10px;
+            font-weight: 900;
+          "
+        >✕</button>
+      </div>
+
+      <div style="padding: 14px 14px 16px;">
+        <div style="font-weight:900; margin-bottom:6px;">Description</div>
+        <div id="modalDesc" style="line-height:1.7;"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tiles = document.querySelectorAll(".tile");
+      const backdrop = document.getElementById("modalBackdrop");
+      const modalTitle = document.getElementById("modalTitle");
+      const modalDesc = document.getElementById("modalDesc");
+      const closeBtn = document.getElementById("closeModalBtn");
+
+      // prompt copy (requirements)
+      const usedPromptText = document.getElementById("usedPromptText");
+      const copyUsedBtn = document.getElementById("copyUsedPromptBtn");
+      const copyUsedStatus = document.getElementById("copyUsedStatus");
+
+      function openModal({ title, desc }) {
+        modalTitle.textContent = title;
+        modalDesc.textContent = desc;
+
+        backdrop.style.display = "flex";
+        backdrop.setAttribute("aria-hidden", "false");
+        closeBtn.focus();
+      }
+
+      function closeModal() {
+        backdrop.style.display = "none";
+        backdrop.setAttribute("aria-hidden", "true");
+      }
+
+      tiles.forEach((tile) => {
+        tile.addEventListener("click", () => {
+          const title = tile.getAttribute("data-title") || "Hobby";
+          const desc = tile.getAttribute("data-description") || "";
+          openModal({ title, desc });
+        });
+      });
+
+      closeBtn.addEventListener("click", closeModal);
+
+      backdrop.addEventListener("click", (e) => {
+        if (e.target === backdrop) closeModal();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && backdrop.style.display === "flex") closeModal();
+      });
+
+      // Copy prompt button
+      copyUsedBtn.addEventListener("click", async () => {
+        const text = usedPromptText.textContent || "";
+        try {
+          await navigator.clipboard.writeText(text);
+          copyUsedStatus.textContent = "Copied!";
+        } catch (err) {
+          copyUsedStatus.textContent = "Couldn’t auto-copy. Select the prompt and press Ctrl+C.";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

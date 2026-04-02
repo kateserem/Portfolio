@@ -1,0 +1,568 @@
+/* //////////   TOGGLE CSS  ////////// */ 
+/* SEARCHED ONLINE "HOW TO CREATE A TOGGLE SWITCH FROM W3 SCHOOLS */
+
+/* Toggle switch container */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+/* Hide default checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Slider background */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+}
+
+/* Slider circle */
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: 0.4s;
+}
+
+/* Checked state */
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:checked + .slider::before {
+  transform: translateX(26px);
+}
+
+/* Rounded look */
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round::before {
+  border-radius: 50%;
+}
+
+/* ////////// HTML CONTENT  ////////// */
+
+body, html {
+    height: 100%;
+    margin: 0;
+    background-color: #f4f7f8;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1,h2, h3 {
+    font-family: "Lucida Console", "Trebuchet MS", monospace;
+    letter-spacing: 1px;
+}
+
+/* /////////    NAVBAR (ALL PAGES)  ///////// */
+
+.navbar_section { /* nav bar container */
+    background-color: #011B48;
+    padding: 12px 20px;
+}
+
+.navbar_container { /* container to hold name and nav links */
+    display: flex; /* needs to flex to get for horizontal layout for nav bar */
+    align-items: center; /* vertically center items */
+    justify-content: space-between; /* space between name and nav links */
+}
+
+.nav_name { /* my name on the left side of nav bar*/
+    color: #ffffff;
+    padding: 10px 16px; /* increase clickable area (border line was too close to text "Kate Serem*/
+    font-size: 18px;
+    font-weight: 800; /*bold it*/
+    border-radius: 12px; /* rounded corners */
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid white;
+}
+
+ul.navbar {
+    list-style: none; /* remove bullet points */
+    display: flex; /* need to make nav buttons horizontal */
+    gap: 12px; /* space between nav buttons */
+}
+
+ul.navbar li a { /* nav buttons style */
+    text-decoration: none; /* remove underline */
+    color: white;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.16);}
+
+ul.navbar li a:hover { /* nav button hovering effect*/
+    background: #19C46B;
+    border: 1px solid rgba(25, 196, 107, 0.65);
+}
+
+.active_nav { /*current page has green border*/
+    border: 1px solid rgba(25, 196, 107, 0.75) !important;
+}
+
+.portfolio_btn { /* special portfolio button in nav bar (having its own style different than the others*/
+    background: #539157 !important;
+}
+
+/* /////////    HERO SECTIONS (ALL PAGES)  ///////// */
+
+.hero_section { 
+    padding: 120px 20px;
+    display: flex; /* to center the white background cards */
+    align-items: center; /* vertically center (want them on top of eachother */
+    background-size: cover; 
+}
+
+.hero_home { /* home page hero image */
+    background-image: url("hero_home.jpg");
+}
+
+.hero_portfolio { /* portfolio page hero image */
+    background-image:url("hero_portfolio.jpg");
+}
+
+.hero_qualifications { /* qualifications page hero with a blurred background and overlay */
+    overflow: hidden; /*prevent overflow of background img to other sections*/
+    position: relative; 
+    z-index: 1;
+}
+
+.hero_qualifications::before { /* blurred background image */
+
+    content: ""; /*for element to show up*/;
+    position: absolute; /*make sure its in the background*/
+    inset: 0; /*make sure the section is completely covered*/
+
+    background: url("hero_qualifications.png");
+    filter: blur(6px) saturate(0.95) contrast(1.05) brightness(0.78);
+
+    transform: scale(1.12);
+    z-index: 0;
+}
+
+.hero_qualifications::after { /* adding a dark overlay */
+    content: ""; /* make resume background appear*/;
+    position: absolute; /* make sure its in the background of the resume section*/
+    inset: 0; /*completely cover section*/
+    background: linear-gradient(to bottom, rgba(1, 27, 72, 0.70), rgba(0, 0, 0, 0.55));
+
+}
+
+.hero_qualifications .hero_card { /* resume white card with resume on it and text */
+    background: white;
+    backdrop-filter: blur(6px); /* slight blur effect */
+}
+
+/*make sure the resume white card is above the background and overlay*/
+.hero_qualifications .hero_wrap, .hero_qualifications .hero_card { 
+    position: relative;
+    z-index: 2; /* above (the other are either on z-index 0 or 1) */
+}
+
+.hero_wrap { /*holds hero cards */
+    max-width: 950px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 26px; /* adding space between the welcome title and school details white background cards*/
+}
+
+.hero_card { /* white background for cards */
+    background: white;
+    padding: 54px 56px;
+    border-radius: 22px;
+    max-width: 780px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18); /*add shdow to add depth*/
+}
+
+
+.info_card { /* white background for school details card */
+    background: white;
+    padding: 22px 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+    text-align: left;
+}
+ 
+.school_name { /* school name title */
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 14px;
+    color: #011B48;
+}
+
+.school_details { /* school details list */
+    list-style: none;
+    padding: 0;
+}
+
+.school_details li::before { /* adding star bullet points */
+    content: "★"; 
+    color: #22385C;
+    margin-right: 8px; /* space between star and text */
+}
+
+/* SECTION DIVIDER (ALL PAGES) */
+.section_divider { /* horizontal line between sections */
+    border: none;
+    height: 2px;
+    width: 70%;
+    margin: 40px auto;
+    background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.65), transparent); /* gradient line */
+}
+
+/* //////////  PORTFOLIO PAGE  ////////// */ 
+
+.section_cards { /*container for portfolio cards*/
+    padding: 45px 20px;
+    text-align: center;
+    background: linear-gradient(to bottom, #9CA5B3, #7f8b9a);
+}
+
+.section_title { /* portfolio title style */
+    background: linear-gradient(135deg, #011B48, #4B5D7B);
+    color: white;
+    font-size: 34px;
+    padding: 26px;
+    border-radius: 20px;
+    margin: 0 auto 40px auto;
+    max-width: 980px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.14); /* add depth */
+}
+
+.card { /* portfolio cards style */
+    display: inline-block;
+    width: 25%;
+    min-width: 240px;
+    border-radius: 16px;
+    padding: 22px;
+    margin: 0 12px 18px;
+    background-color: #f7f4f3;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.10);
+    transition: transform 0.25s ease; /* hover effect on card */
+
+ 
+}
+
+.card:hover { /* hover effect on portfolio cards */
+    transform: translateY(-8px);
+}
+
+.card_button { /* portfolio card button style */
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    background: #22385C;
+    border-radius: 12px;
+    padding: 10px 16px;
+    font-weight: 800;
+}
+
+body.portfolio_page .portfolio_text_block .hero_title {
+  margin: 10px 0 14px 0;
+  font-size: 46px;
+  font-weight: 900;
+      color: #011B48;
+}
+
+body.portfolio_page .portfolio_text_block .hero_text {
+  margin: 0 0 18px 0;
+  line-height: 1.75;
+  font-size: 15px;
+    color:#1f2a3a
+}
+
+/* //////////  FOOTER (ALL PAGES)  ////////// */
+
+.site_footer {
+    background: linear-gradient(to right, #011B48, #173B6C); /* dark blue gradient*/
+    padding: 40px 20px;
+    text-align: center; /*center text in footer*/
+}
+
+.footer_links img {
+    width: 90px; /*width of icon for github and linkedin icon*/
+}
+
+/* ///////////////////////  PERSONAL PROFILE PICTURE     ///////////////////*/
+.profile_pic {
+    width: 160px;
+    border-radius: 50%;
+    border: 3px solid #011B48;
+}
+
+/* ///////////////////////  QUALIFICATIONS LIST    ///////////////////*/
+
+.simple_list { /*remove list styles*/
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.simple_list li {
+    margin-bottom: 10px;
+}
+
+.resume_pdf_link:hover { /*hover effect*/
+    transform: translateY(-3px);
+}
+
+.pdf_icon {
+    width: 120px;
+    height: auto;
+}
+
+
+/* //////////  GLOBAL BUTTON STYLE  ////////// */
+.primary_button {
+    display: inline-block;
+    margin-top: 18px;
+    text-decoration: none;
+    color: white;
+    background: #22385C;
+    border-radius: 12px;
+    padding: 12px 18px;
+    font-weight: 800;
+    border: 1px solid #19C46B;
+}
+
+.primary_button:hover {
+    background: rgba(27, 97, 61, 0.936); /*on hover change color to this*/
+    transform: translateY(-2px); /*move the button up a little bit*/
+    box-shadow: 0 10px 22px rgba(25, 196, 107, 0.25); /*add shadow for depth*/
+}
+
+/* ////////////////////////  QUALIFICATIONS PAGE  ///////////////////*/
+
+.resume_hint { /*text under my resume*/
+    margin-top: 20px;
+    font-weight: 700;
+    color: #22385C;
+    letter-spacing: 1px;
+}
+
+.resume_pdf_link {
+    display: block;
+    margin-top: 16px;
+}
+body.qualifications_page .resume_embed_box iframe {
+    height: 770px;                
+    width: 100%;
+    width: 500px; /*width of the embedded resume*/
+
+    border: none;
+    border-radius: 12px;
+  
+}
+
+.qualifications_section {
+    text-align: center;
+    padding: 55px 20px 45px 20px;
+    background: linear-gradient(to bottom, #9CA5B3, #7f8b9a);
+}
+
+.qualifications_title {
+    padding: 18px 26px;
+    max-width: 520px;
+    margin: 0 auto 35px auto;
+    text-align: center;
+    background: white;
+    border-radius: 16px;
+    color: #011B48;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.qualifications_card {
+    display: inline-block;
+    vertical-align: top;
+    width: 25%;
+    min-width: 240px;
+    border-radius: 16px;
+    padding: 22px 18px;
+    margin: 0 12px 18px 12px;
+    background-color: #f7f4f3;
+    border: 1px solid rgba(31, 49, 61, 0.12);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.10);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.qualifications_card:hover { /*on hover*/
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.14); /*add depth*/
+}
+
+.qualifications_card ul { 
+    list-style: none; /*remove weird list style*/
+    padding: 0;
+    margin: 0;
+}
+
+.qualifications_card li {
+    margin-bottom: 8px;
+}
+
+/* //////////   FOOTER STYLE FOR AREAS OF INTEREST  //////////*/
+.footer_title {
+    color: white;
+    margin: 0 0 18px 0;
+    letter-spacing: 1px;
+}
+
+.footer_text {
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 900px;
+    margin: 18px auto 0 auto;
+    line-height: 1.6;
+}
+
+.footer_pills { /*container for all the pill labels*/
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.pill { /*individual pill styles*/
+    color: white;
+    font-weight: 800;
+    padding: 10px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* /////////  SERVICES PAGE  ////////// */
+
+.service_section {
+    padding: 45px 20px;
+    text-align: center;
+    background:#7f8b9a;
+}
+
+.service_title {
+    background: linear-gradient(135deg, #011B48, #4B5D7B);
+    color: white;
+    font-size: 34px;
+    padding: 26px;
+    border-radius: 20px;
+    margin: 0 auto 35px auto;
+    max-width: 980px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.14);
+}
+
+/* container holding cards */
+.service_list {
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column; /*make them go in column if page in more narrow*/
+    gap: 18px;
+}
+
+.service_card { /*style of service card*/
+    background: #f7f4f3;
+    border-radius: 18px;
+    padding: 22px 22px;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.10);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: left;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service_card:hover {  /*on hover*/
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.14);
+}
+
+
+.service_left { /*name of club and main stuff done in club*/
+    min-width: 220px;
+    max-width: 260px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: rgba(1, 27, 72, 0.07);
+    border: 1px solid rgba(1, 27, 72, 0.12);
+}
+
+.service_name {
+    font-weight: 900;
+    font-size: 18px;
+    color: #011B48;
+    margin-bottom: 6px;
+    font-family: "Lucida Console", "Trebuchet MS", monospace;
+}
+
+.service_tag { 
+    font-size: 13px;
+    font-weight: 700;
+    color: rgba(1, 27, 72, 0.75);
+}
+
+/*description on the right */
+.service_desc {
+    flex: 1;
+    color: #1f2a3a;
+    line-height: 1.65;
+}
+
+.service_card {
+    position: relative;
+}
+
+/* LANDING PAGE PROFESSIONAL WRITING PARAGRAPH*/
+.hero_title {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: white;
+    margin-top:0;
+}
+
+.hero_text {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto 15px auto;
+    color: whitesmoke;
+}
+
+
+.hero_card_text { /*fixing the style for port page text*/
+    color: #000;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 15px;
+    text-align: center;
+}
+
+
+.service_text_block {
+    background: #7f8b9a;
+    text-align: center;
+    padding-bottom: 100px;
+}
+

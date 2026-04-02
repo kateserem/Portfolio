@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <link id="site_theme" rel="stylesheet" href="styles1.css"> <!--link to the current stylesheet (will be changed to the other when toggled)-->
+    <script src="script.js" defer></script> <!--javascript logic to control the style toggle button-->
+</head>
+
+<body class="home_page">
+
+    <!--NAVIGATION BAR (The same for every page)-->
+    <div class="navbar_section">
+        <nav class="navbar_container">
+
+            <!-- Name on the nav bar (left side)-->
+            <div class="nav_name">Kate Serem</div> 
+
+            <!-- Navigation links to other pages-->
+            <ul class="navbar">
+                <li><a  href="index.html" class="active_nav">Home</a></li> <!-- apply the class "active_nav" to indicate current page-->
+                <li><a href="qualifications.html">Qualifications</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="genai.html">AI</a></li>
+                <li><a class="portfolio_btn" href="portfolio.html">Portfolio</a></li> <!-- always green-->
+            </ul>
+
+            <!--toggle button for switching between style 1 and 2-->
+            <label class="switch">
+                <input type="checkbox" id="styleToggle"> <!--checkbox input-->
+                <span class="slider round"></span> <!--make it look like a sliding toggle switch-->
+            </label>
+
+        </nav>
+
+        
+    </div>
+
+    <!--HOME IMAGE SECTION aka landing page (with welcome and brief details text )-->
+    <div class="hero_section hero_home">
+        <div class="hero_wrap"> <!-- needing to center the following (2) white background cards cards -->
+
+            <!--  1. white background card stating welcome message and what the website is about-->
+            <div class="hero_card">
+                <h1>User Detected — Welcome</h1>
+            </div>
+
+            <!-- 2. white background card including basic school information (school, major and name)-->
+            <div class="info_card">
+                <div class="school_name">Texas A&M University</div>
+                <ul class="school_details">
+                    <li>Major: Computer Engineering</li>
+                    <li>Minor: Cybersecurity</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- EXPLORE MY WORK SECTION: (3) white cards linking to projects, qualifications and service page-->
+    <div class="section_cards">
+
+        <!-- DIVIDER LINE -->
+        <hr class="section_divider">
+        <!-- DIVIDER LINE -->
+
+        <h1 class="section_title">Explore My Work</h1> <!-- add a gradient style behind title block-->
+
+        <!-- 1. card for projects page link-->
+        <div class="card">
+            <h3>Projects</h3>
+            <p>View My Technical Projects</p>
+            <a class="card_button" href="portfolio.html">Portfolio</a>
+        </div>
+
+        <!-- 2. card for qualifications page link -->
+        <div class="card">
+            <h3>Qualifications</h3>
+            <p>Education & Skills</p>
+            <a class="card_button" href="qualifications.html">Qualifications</a>
+        </div>
+
+        <!-- 3. card for service page link -->
+        <div class="card">
+            <h3>Service</h3>
+            <p>Organizations & Involvement</p>
+            <a class="card_button" href="service.html">Service</a>
+        </div>
+
+        <!-- DIVIDER LINE -->
+        <hr class="section_divider">
+        <!-- DIVIDER LINE -->
+
+        <h1 class="hero_title">
+            Aspiring Cybersecurity Engineer
+        </h1>
+
+        <p class="hero_text">
+            Howdy! My name is Kate Serem. 
+            I am a Computer Engineering student at Texas A&M University pursuing a minor 
+            in Cybersecurity with a strong interest in defensive security and threat detection. 
+            I enjoy learning how systems work at a low level and applying that knowledge to build
+            projects in my free time that help identify malicious or abnormal behaviors.
+        </p>
+
+        <p class="hero_text">
+            My technical experience includes Python, C++, HTML, CSS, and JavaScript. 
+            Additionally, I have practiced with version control using Git and GitHub 
+            and useful tools like Bootstrap. Through coursework and independent projects,
+            I have developed projects including the File Integrity Monitoring (FIM), 
+            Keylogger Detection Tool and collaborated in building a game engine. I am 
+            motivated by the challenge of improving system reliability while strengthening 
+            security through ethical solutions.
+
+        </p>
+
+        <p class="hero_text">
+            This website showcases my technical projects, academic qualifications and campus
+            involvement. Together, these areas represent my growth in learning computer 
+            engineering with a focus on cybersecurity. I am eager to learn and grow as I 
+            pursue my education and experience what cybersecurity has to offer.
+        </p>
+
+        <!-- DIVIDER LINE -->
+        <hr class="section_divider">
+        <!-- DIVIDER LINE -->
+    </div>
+
+    <!-- FOOTER SECTION: with links to GitHub and LinkedIn -->
+    <div class="site_footer">
+        <div class="footer_links">
+
+            <!-- GitHub link -->
+            <a href="https://github.com/kateserem" target="_blank"> <!-- open in new tab-->
+                <img src="github_icon.png">
+            </a>
+            
+            <!-- LinkedIn link -->
+            <a href="https://www.linkedin.com/in/kateserem" target="_blank"> <!-- open in new tab-->
+                <img src="linkedin_icon.png">
+            </a>
+
+        </div>
+    </div>
+
+</body>
+
+</html>

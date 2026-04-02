@@ -1,0 +1,822 @@
+/* //////////   TOGGLE CSS  ////////// */
+/* SEARCHED ONLINE "HOW TO CREATE A TOGGLE SWITCH FROM W3 SCHOOLS" */
+
+/* Toggle switch container */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+    margin-right: 50px; /*move button to the left a bit*/
+}
+
+/* Hide default checkbox */
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* Slider background */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+}
+
+/* Slider circle */
+.slider::before {
+    content: "";
+    position: absolute;
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: 0.4s;
+}
+
+/* Checked state */
+input:checked + .slider {
+    background-color: #2196F3;
+}
+
+input:checked + .slider::before {
+    transform: translateX(26px);
+}
+
+/* Rounded look */
+.slider.round {
+    border-radius: 34px;
+}
+
+.slider.round::before {
+    border-radius: 50%;
+}
+
+/* ///////////  HTML CONTENT /////////// */
+
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+
+}
+
+body { /*page font and using to make the whole page with the image of my choice*/
+    background-image: url("hero_home.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+/* /////////    NAVBAR (ALL PAGES)  ///////// */
+/* not changing from style 1, going to keep as is*/
+
+.navbar_section { /* nav bar container */
+    background-color: #011B48;
+    padding: 12px 20px;
+}
+
+.navbar_container { /* container to hold name and nav links */
+    display: flex; /* needs to flex to get for horizontal layout for nav bar */
+    align-items: center; /* vertically center items */
+    justify-content: space-between; /* space between name and nav links */
+}
+
+.nav_name { /* my name on the left side of nav bar*/
+    color: #ffffff;
+    padding: 10px 16px; /* increase clickable area */
+    font-size: 18px;
+    font-weight: 800; /* bold it */
+    border-radius: 12px; /* rounded corners */
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid white;
+}
+
+ul.navbar {
+    list-style: none; /* remove bullet points */
+    display: flex; /* make nav buttons horizontal */
+    gap: 12px; /* space between nav buttons */
+    margin: 0;
+    padding: 0;
+}
+
+ul.navbar li a { /* nav buttons style */
+    text-decoration: none; /* remove underline */
+    color: white;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+ul.navbar li a:hover { /* nav button hovering effect */
+    background: #19C46B;
+    border: 1px solid rgba(25, 196, 107, 0.65);
+}
+
+.active_nav { /* current page has green border */
+    border: 1px solid rgba(25, 196, 107, 0.75) !important;
+}
+
+.portfolio_btn { /* special portfolio button in nav bar */
+    background: #539157 !important;
+}
+
+/* /////////  HERO SECTION   ///////// */
+
+.hero_section.hero_home {
+    padding: 48px 0 16px 0; /*add space between user detected title and the nav bar*/
+}
+
+.hero_wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero_card { /* white background for cards */
+    background: white;
+    padding: 54px 56px;
+    border-radius: 22px;
+    max-width: 780px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18); /*add shdow to add depth*/
+}
+
+.hero_card h1 { /*user detected - welcome title*/
+    font-size: 44px;
+    margin: 0;
+}
+
+/* hidethe school info card so it is no longer on the screen*/
+.info_card {
+    display: none;
+}
+
+/* ///////// TWO-COLUMN GRID LAYOUT ///////// */
+
+.section_cards {
+    padding: 45px 20px;
+    text-align: center;
+    background: linear-gradient(to bottom, #9CA5B3, #7f8b9a);
+  
+    max-width: 1200px;
+    margin: 18px auto 0 auto;
+    padding: 0 40px 70px 40px;
+
+    display: grid; /*required to get the columsn and rows on the landing page*/
+    grid-template-columns: 350px 1fr; /*420px wide for the cards on the left, 1fr takes up the remaining space for the paragraphs*/ 
+    column-gap: 200px; 
+    row-gap: 28px;
+
+    background: transparent;
+}
+
+/* hideing explore my work and divider lines */
+.section_title, .section_divider {
+  display: none;
+}
+
+/* /////////// LEFT COLUMN  ////////// */
+
+.section_cards > .card:nth-of-type(1) {
+    margin-top: 100px; /*move down a little from title*/
+
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.section_cards > .card:nth-of-type(2) {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.section_cards > .card:nth-of-type(3) {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+.card {/* portfolio cards style */
+    display: inline-block;
+    min-width: 240px;
+    border-radius: 16px;
+    background-color: #f7f4f3;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.10);
+
+    background: rgba(255, 255, 255, 0.94);
+    padding: 26px 22px; /*add padding, touching top of card*/
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.26);
+
+  
+}
+
+.card h3 { /* card titles*/
+    margin: 0 0 10px 0;
+    color: #011B48;
+    font-size: 30px;
+    font-weight: 750;
+}
+
+.card p {
+    color: #233;
+    font-size: 25px;
+}
+
+.card_button { /*card buttons*/
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    background: #22385C;
+    border-radius: 12px;
+    padding: 10px 16px;
+    font-weight: 800;
+}
+
+/* /////////    RIGHT COLUMN   ////////// */
+.section_cards > h1.hero_title { /* target on the "aspiring cyberengineer title*/
+    grid-column: 2; /*column 2*/
+    grid-row: 1; /* row 1*/
+    color: white;
+    font-size: 54px;
+
+}
+
+.section_cards > p.hero_text { /*target aspring text*/
+    grid-column: 2; /*column 2*/
+    max-width: 700px;
+    font-size: 18px;
+    color: white;
+}
+
+.section_cards > p.hero_text:nth-of-type(1) {
+    grid-row: 2;
+}
+
+.section_cards > p.hero_text:nth-of-type(2) {
+    grid-row: 3;
+}
+
+.section_cards > p.hero_text:nth-of-type(3) {
+    grid-row: 4;
+}
+
+/* hide the footer from style 1*/
+.site_footer {
+    display: none;
+}
+
+body.home_page .site_footer {
+    background: linear-gradient(to right, #011B48, #173B6C); /* dark blue gradient*/
+    padding: 40px 20px;
+    text-align: center; /*center text in footer*/
+    display:block;
+
+
+}
+
+body.home_page .footer_links img {
+    width: 90px; /*width of icon for github and linkedin icon*/
+}
+
+/* ///////////// QUALIFICATINS PAGE ///////////*/
+
+
+body.qualifications_page {  /*need a two column layout for style 2*/
+    /*grid*/
+    display: grid;
+    grid-template-columns: 520px 520px; /*each 520px wide*/
+    gap: 80px; /*space between the two columns*/
+
+    justify-content: center; 
+   
+
+}
+
+body.qualifications_page .navbar_section {
+    position: fixed;
+    width: 100%; /*stretch to both ends of the page*/
+  
+}
+
+/* LEFT COLUMN */
+body.qualifications_page .section_cards {
+
+    /*which column and row*/
+    grid-column: 1; 
+    grid-row: 2;
+
+    display: flex;
+    flex-direction: column; /*column direction for left cards*/
+    gap: 13px; /*gap between the cards vertically*/
+
+    background: transparent;
+    margin: 0; /*prevent overlap with resume section card*/
+
+    text-align: center;
+    align-items: center;
+
+    
+
+}
+
+
+body.qualifications_page .section_cards .qualifications_text_block {
+    width: 100%;
+    text-align: center;
+
+    margin-left: 50px; /*move qual text to the right a little bit*/
+    min-width: 1000px; /*make the text box longer*/
+   
+}
+
+
+
+/*hide these sections away. used in style 1*/
+body.qualifications_page .section_cards .section_title,
+body.qualifications_page .section_cards .section_divider {
+    display: none;
+}
+
+
+body.qualifications_page .section_cards .card { /*qual cards styling*/
+    width: 100%;
+    margin-top: 30px; /*move down from nav bar a little to align with resume box*/
+    padding: 26px 26px;
+
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 18px;
+    border: 1px solid rgba(1, 27, 72, 0.10);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.14);
+
+
+    
+}
+
+/* RIGHT COLUMN */
+body.qualifications_page .hero_section.hero_qualifications {
+
+    /*which column and row*/
+    grid-column: 2;
+    grid-row: 2;
+    
+    margin: 30px; /*align with the left cards (move down from nav bar*/
+
+    
+
+}
+
+body.qualifications_page .hero_section.hero_qualifications .hero_wrap {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+
+    display: block;
+    
+}
+
+/*resume card*/
+body.qualifications_page .hero_section.hero_qualifications .hero_card {
+    width: 100%;
+  
+
+    padding: 28px;
+    width:560px; /*width of the resume white card background*/
+
+    text-align: center;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 18px;
+    border: 1px solid rgba(1, 27, 72, 0.10);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.14);
+
+
+}
+
+
+body.qualifications_page .resume_embed_box iframe {
+    height: 770px;                
+    width: 100%;
+    width: 500px; /*width of the embedded resume*/
+
+    border: none;
+    border-radius: 12px;
+  
+}
+
+body.qualifications_page .qualifications_text_block {
+    width: 100%;
+    max-width: 900px; /*stretch text*/
+    margin: 0 auto;/*make it be in center */
+    
+    text-align: center; /*center text*/
+
+}
+
+
+/*hero tittle*/
+body.qualifications_page .qualifications_text_block .hero_title {
+    margin: 10px 0 14px 0; /*get away from the other blocks*/
+    text-align: center;
+    font-size: 46px;
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.92);
+    text-shadow: 0 12px 24px rgba(0, 0, 0, 0.55);
+}
+
+body.qualifications_page .qualifications_text_block .hero_text {
+    margin: 0 0 18px 0;
+    line-height: 1.75; /*line spacing*/
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.88);
+    
+}
+
+/*foooter */
+body.qualifications_page .site_footer {
+    width: 100%;
+    margin: 0px auto; /*automatically fix left and right marigin to be centered*/
+
+    display: block;
+    padding: 22px;
+
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 18px;
+    border: 1px solid rgba(1, 27, 72, 0.10);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.16);
+
+    text-align: center;
+
+    margin-left: 370px;
+}
+
+
+
+/*qualifcations list in the 3 cards*/
+.simple_list{
+  list-style: none; /*remove bullet points*/
+  
+
+}
+.simple_list li{
+  margin: 8px 0; /*verticlaly*/
+  
+}
+
+/* /////////// SERVICE PAGE ///////////////*/
+.service_section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.service_title {
+    background: linear-gradient(135deg, #011B48, #4B5D7B);
+    color: white;
+    font-size: 34px;
+    padding: 26px;
+    border-radius: 20px;
+    margin: 0 auto 35px auto;
+    max-width: 980px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.14);
+}
+
+/* container holding cards */
+.service_list {
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column; /*make them go in column if page in more narrow*/
+    gap: 18px;
+}
+
+.service_card { /*style of service card*/
+    background: #f7f4f3;
+    border-radius: 18px;
+    padding: 22px 22px;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.10);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: left;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+    
+}
+
+.service_card:hover {  /*on hover*/
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.14);
+}
+
+
+.service_left { /*name of club and main stuff done in club*/
+    min-width: 220px;
+    max-width: 260px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: rgba(1, 27, 72, 0.07);
+    border: 1px solid rgba(1, 27, 72, 0.12);
+}
+
+.service_name {
+    font-weight: 900;
+    font-size: 18px;
+    color: #011B48;
+    margin-bottom: 6px;
+    font-family: "Lucida Console", "Trebuchet MS", monospace;
+}
+
+.service_tag { 
+    font-size: 13px;
+    font-weight: 700;
+    color: rgba(1, 27, 72, 0.75);
+}
+
+/*description on the right */
+.service_desc {
+    flex: 1;
+    color: #1f2a3a;
+    line-height: 1.65;
+}
+
+.service_card {
+    position: relative;
+}
+
+
+body.service_page{
+    display: grid;
+    grid-template-columns: 2fr 1fr;   
+    grid-template-rows: auto 1fr;  
+    gap: 0;
+    align-items: start;
+
+
+    display: grid;
+    grid-template-columns: 2fr 1fr; /*66% current 33%former width length*/
+}
+
+
+
+body.service_page section.service_section:nth-of-type(1){
+    grid-column: 1;
+    grid-row: 2;
+}
+
+body.service_page section.service_section:nth-of-type(1) .service_list {
+    display: flex;        
+    flex-direction: row;    /* make current cards side by six*/
+    gap: 0px;
+} 
+
+body.service_page section.service_section:nth-of-type(2) {
+    grid-column: 2;
+    grid-row: 2;
+  
+}
+
+body.service_page section.service_section:nth-of-type(2) .service_list {
+    grid-column: 2;
+
+}
+
+
+.service_text_section { /*service paragrpahs*/
+    margin-left: 700px; /*move to the right a bit*/
+}
+
+
+
+body.service_page section.service_section:nth-of-type(1) .service_left {
+    max-width: 100%;
+    width: 100%;
+    margin-bottom: 12px;       
+
+    text-align: center;
+    width: fit-content; /*make the box around the titles fix within the body, no overlapping*/
+}
+
+/*stack the title aboce the text*/
+body.service_page section.service_section:nth-of-type(2) .service_card {
+    flex-direction: column;      /* make title and text vertically aligned*/
+    align-items: center;     
+    text-align: center;
+    
+}
+
+body.service_page section.service_section:nth-of-type(2) .service_left {
+    max-width: 100%;
+        width: fit-content;
+    margin-bottom: 12px;         /* space below title box */
+    text-align: center;
+
+}
+
+
+body.service_page .navbar_section {
+    grid-column: 1 / -1; /*stretch nav across width of grid */
+    grid-row: 1;
+}
+
+/*column 1*/
+body.service_page section.service_section:nth-of-type(1){
+    grid-column: 1;
+    grid-row: 2;
+}
+
+/*column2*/
+body.service_page section.service_section:nth-of-type(2){
+    grid-column: 2;
+    grid-row: 2;
+}
+
+
+body.service_page .service_section{
+    width: 100%;
+    margin: 0;
+    background: transparent; 
+  
+}
+
+body.service_page .service_list{ /*remove weird styling*/
+    max-width: none;
+    width: 100%;
+    margin: 0;
+}
+
+
+body.service_page section.service_section:nth-of-type(1) .service_list{
+    display: flex;
+    flex-direction: row; /*row direction for list of service*/
+}
+
+body.service_page section.service_section:nth-of-type(1) .service_card{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 50%;
+    box-sizing: border-box; /*include padding and bordin in width calc*/
+}
+
+body.service_page section.service_section:nth-of-type(2) .service_card{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+body.service_page .service_left{
+    width: fit-content;
+    max-width: 100%;
+    text-align: center;
+}
+
+
+body.service_page .service_desc{ /*link buttons*/
+    text-align: center;
+}
+
+
+body.service_page .service_text_block{ /*service tex block*/
+    padding: 22px;
+    border-radius: 18px;
+    background: transparent;
+    color: #f7f4f3;
+
+    margin-bottom: 200px;
+    text-align: center;
+
+}
+
+/*////////// PORTFOLIO PAGE  ////////////*/
+
+body.portfolio_page {
+    background-image: url("hero_portfolio.jpg");
+    display: grid;
+    grid-template-columns: 520px 520px;
+    gap: 80px;
+    justify-content: center;
+    padding-bottom: 400px; /*add a little more space between the contenta nd the bottom*/
+}
+
+
+body.portfolio_page .navbar_section {
+    position: fixed;
+    width: 100%;
+    z-index: 1;
+}
+
+/* LEFT COLUMN*/
+
+body.portfolio_page .section_cards {
+    grid-column: 1;
+    grid-row: 2;
+
+    display: flex;
+    flex-direction: column;
+    gap: 13px; /*gap betweent he card verticaly*/
+
+    background: transparent;
+    margin: 0;
+    padding: 0;
+
+    text-align: center;
+    align-items: center;
+}
+
+/*hide these away (used in style 1)*/
+body.portfolio_page .section_title, body.portfolio_page .section_divider {
+    display: none;
+}
+
+
+body.portfolio_page .section_cards .card {/* project cards */
+    width: 100%;
+    margin-top: 20px;   /*dont want to touch the top*/
+    padding: 22px 22px;
+
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 18px;
+    border: 1px solid rgba(1, 27, 72, 0.10);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.14);
+  
+}
+
+body.portfolio_page .section_cards .card p { /*the project card text*/
+    font-size: 14px;
+    line-height: 1.55;
+    margin-bottom: 10px;
+}
+
+
+/* ================= RIGHT COLUMN ================= */
+/* Profile picture card */
+
+body.portfolio_page .hero_section.hero_portfolio {
+    grid-column: 2;
+    grid-row: 2;
+
+    margin: 30px;
+    padding: 0;
+}
+
+body.portfolio_page .hero_section.hero_portfolio .hero_wrap {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    display: block;
+}
+
+body.portfolio_page .hero_section.hero_portfolio .hero_card {
+    width: 560px;
+    padding: 28px;
+
+    text-align: center;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 18px;
+    border: 1px solid rgba(1, 27, 72, 0.10);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.14);
+}
+
+
+body.portfolio_page .hero_section.hero_portfolio .profile_pic {
+    width: 220px;
+    margin-bottom: 14px;
+    border-radius: 50%;
+    border: 3px solid #011B48;
+}
+
+/* PORTFOLIO PARAGRAPH*/
+body.portfolio_page .portfolio_text_block {
+    grid-row: 3;
+    max-width: 900px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.92);
+
+}
+
+body.portfolio_page .portfolio_text_block .hero_title {
+    margin: 10px 0 14px 0;
+    font-size: 46px;
+    font-weight: 900;
+    color: #011B48;
+}
+
+body.portfolio_page .portfolio_text_block .hero_text {
+    margin: 0 0 18px 0;
+    line-height: 1.75;
+    font-size: 15px;
+    color:#1f2a3a
+}
+

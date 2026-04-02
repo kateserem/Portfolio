@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Qualifications</title>
+
+    <link id="site_theme" rel="stylesheet" href="styles1.css"> <!--link to the current stylesheet (will be changed to the other when toggled)-->
+    <script src="script.js" defer></script> <!--javascript logic to control the style toggle button-->
+</head>
+
+<body class="qualifications_page">
+
+    <!--NAVIGATION BAR (The same for every page)-->
+    <div class="navbar_section">
+        <nav class="navbar_container">
+
+            <!-- Name on the nav bar (left side)-->
+            <div class="nav_name">Kate Serem</div> 
+
+            <!-- Navigation links to other pages-->
+            <ul class="navbar">
+                <li><a  href="index.html">Home</a></li> <!-- apply the class "active_nav" to indicate current page-->
+                <li><a href="qualifications.html" class="active_nav">Qualifications</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="genai.html">AI</a></li>
+                <li><a class="portfolio_btn" href="portfolio.html">Portfolio</a></li> <!-- always green-->
+            </ul>
+
+            <!--toggle button for switching between style 1 and 2-->
+            <label class="switch">
+                <input type="checkbox" id="styleToggle"> <!--checkbox input-->
+                <span class="slider round"></span> <!--make it look like a sliding toggle switch-->
+            </label>
+
+        </nav>
+
+        
+    </div>
+
+    <!-- QUALIFICATIONS IMG (with link to resume)-->
+    <div class="hero_section hero_qualifications">
+        <div class="hero_wrap"> <!-- needing to center the following (1) white background card for resume-->
+
+            <!-- 1. white background card for resume -->
+            <div class="hero_card">
+                <h1>My Resume</h1>
+                <p class="resume_hint">↓ PDF Below ↓</p>
+
+                <!-- link to resume with pdf picture as the link-->
+                <!--updated resume to be embedded-->
+                <div class="resume_embed_box">
+                    <iframe 
+                        src="resume.pdf" 
+                        width="100%"
+                        height="400px"
+                        style="border: none; border-radius: 12px;"
+                    ></iframe>
+                </div>
+               
+            </div>
+        </div>
+    </div>
+
+    <!-- QUALIFICATIONS CARDS SECTION: with (3) cards for education, skills, and certifications-->
+    <div class="section_cards">
+
+        <!-- DIVIDER LINE -->
+        <hr class="section_divider">
+        <!-- DIVIDER LINE -->
+
+        <h1 class="section_title">Qualifications</h1> <!-- add a gradient style behind title block-->
+
+        <!-- 1. education card-->
+        <div class="card">
+            <h3>Education</h3>
+            <p>
+                Texas A&M University<br />
+                B.S. Computer Engineering<br />
+                Minor: Cybersecurity
+                Expected Graduation: December 2027<br />
+            <br />
+                Relevent Course Work: <br />
+                Intro to Computer Systems<br />
+                Data Analytics for Cybersecurity <br />
+                Cybersecurity Risk<br />
+            </p>
+        </div>
+
+        <!-- 2. skills card-->
+        <div class="card">
+            <h3>Skills</h3>
+            <ul class="simple_list">
+                <li><b>Programming:</b> Python, C++</li>
+                <li><b>Web:</b> HTML, CSS, JavaScript</li>
+                <li><b>Tools:</b> Git, Github, Bootstrap</li>
+            </ul>
+        </div>
+
+        <!-- 3. certifications card-->
+        <div class="card">
+            <h3>Certifications</h3>
+            <ul class="simple_list">
+                <li>Global Career Accelerator – Coding for Web Development</li>
+                <li>CompTIA Preperation Course Security+ Completed Through Texas A&M Univeristy | Exam Voucher Received</li>
+            </ul>
+        </div>
+
+        <!-- DIVIDER LINE -->
+        <hr class="section_divider">
+        <!-- DIVIDER LINE -->
+    
+        <div class="qualifications_text_block">
+            <h1 class="hero_title">Qualifications</h1>
+
+            <p class="hero_text">
+                I am a Computer Engineering student at Texas A&M University pursuing a minor 
+                in Cybersecurity. My coursework and projects have shaped my interest in defensive 
+                security and threat detection. I enjoy learning the concepts that build the foundation 
+                of cybersecurity engineers. Understanding how computer systems work at a deeper level 
+                has allowed me to understand how operating systems work, permissions and Linux commands.
+                
+                
+            </p>
+
+            <p class="hero_text">
+                My strongest programming languages are Python and HTML/CSS + JavaScript for Web Development. 
+                In Python, I have built security-focused tools that use hashing, logging, and process 
+                monitoring. I have experience with web development using HTML, CSS, and JavaScript, which 
+                helps me communicate technical work through clear and accessible interfaces. I am excited 
+                to dive deeper in web development through the Foundations of Software Engineering course 
+                and learn more about SQL databases.
+            </p>
+
+            <p class="hero_text">
+                My technical interests include Cybersecurity, Information Technology and Web development. 
+                In the future, I want to continue strengthening my skills in incident response workflows, 
+                log analysis, and detection engineering. I am also interested in learning more about how 
+                security tools scale. I am eager to learn more through hands-on experience and hope to 
+                expand my knowledge this way.
+                In my free time, I have been gradually working on the SOC Analyst 1 Route through TryHackMe.com and plan on working through CTFs through HackTheBox.com.
+            </p>
+
+            <!-- DIVIDER LINE -->
+            <hr class="section_divider">
+            <!-- DIVIDER LINE -->
+
+        </div>
+
+    <!-- TECHNICAL INTERESTS (as the footer) (footer-style block) -->
+    <div class="site_footer ">
+
+        <!-- Footer Title "Tech Areas of Interest"-->
+        <h2 class="footer_title">Technical Areas of Interest</h2>
+
+        <!-- Footer Pills (make them look like pills with a white solid border)-->
+        <div class="footer_pills">
+            <!-- not a list so use span -->
+            <span class="pill">Cybersecurity</span>
+            <span class="pill">Information Technology</span>
+            <span class="pill">Web Development</span>
+        </div>
+
+        <!-- small paragraph explaining my aread of interest-->
+        <p class="footer_text">
+            I am interested in defensive cybersecurity (blue teaming) and threat detection.
+            I enjoy learning how systems work and how to make them safer and more reliable.
+            Web development is also an interest of mine as creating smooth websites are fun to do to explore my creativity.
+        </p>
+    </div>
+</body>
+
+</html>
